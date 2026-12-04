@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="Govind Kumar, aspiring software developer intern. Go, C++, Python (FastAPI), PostgreSQL and Redis projects.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Govind Kumar – Software &amp; Backend Engineer Intern Candidate</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Main"><b>Govind Kumar</b>
+<ul><li><a href="#focus">Focus</a></li><li><a href="#projects">Projects</a></li><li><a href="#achievements">Achievements</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li><li><button class="tgl" id="tgl" type="button" aria-label="Switch to light theme" title="Switch theme">☀️</button></li></ul></nav>
+
+<header class="hero">
+<div>
+<p class="hello">Hello, I’m</p>
+<h1>Govind Kumar</h1>
+<div class="role">an aspiring software developer intern</div>
+<div class="stack">Go, C++, Python (FastAPI), PostgreSQL &amp; Redis</div>
+<p>B.Tech (Mathematics &amp; Computing) student at NIT Durgapur building concurrent backend services, storage internals, and low-latency APIs, backed by strong DSA and algorithmic problem-solving.</p>
+<div class="btns"><a class="btn main" href="#projects">Explore Projects</a><a class="btn" id="resume" href="Govind_Kumar_Resume.pdf" target="_blank" rel="noopener">Download my CV</a></div>
+<div class="links quick"><a href="https://github.com/govind-geethub">GitHub</a><a href="https://linkedin.com/in/govind-kr1905">LinkedIn</a><a href="mailto:govind16kr@gmail.com">govind16kr@gmail.com</a></div>
+</div>
+<figure class="photo"><img src="assets/profile.jpg" alt="Photo of Govind Kumar smiling, wearing a navy blazer over a white shirt"></figure>
+</header>
+</div>
+
+<section id="focus"><div class="wrap">
+<h2>Backend &amp; systems focus</h2>
+<div class="about">
+<div>
+<p>I design backend logic that stays correct under load: indexes and caches that keep reads fast, goroutines and async I/O that keep services concurrent, and clean REST APIs on top.</p>
+<p>My projects go below the API on purpose. I’ve written a B+ tree and buffer pool from scratch, and I’ve built services where Redis keeps redirects under 1 ms.</p>
+</div>
+<div class="skills2">
+<div><h3>Languages</h3><p>C++, Go (Golang), Python, C, SQL</p></div>
+<div><h3>Backend &amp; Databases</h3><p>Go-Fiber, FastAPI, REST APIs, JWT Authentication, PostgreSQL, Redis, SQLAlchemy (async), Alembic, SQLC, Goose, Database Internals (B+ Trees, LRU Caching)</p></div>
+<div><h3>Core Concepts</h3><p>Concurrency, Goroutines, Async I/O, Caching, Indexing</p></div>
+<div><h3>DevOps &amp; Tools</h3><p>Docker, Git &amp; GitHub, Render, Streamlit, Postman, HTML, CSS</p></div>
+</div>
+</div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<h2>Projects</h2>
+<div class="filters" role="group" aria-label="Filter projects">
+<button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="go" aria-pressed="false">Go &amp; Systems</button><button type="button" data-f="api" aria-pressed="false">Backend APIs</button>
+</div>
+
+<article class="proj" data-cat="go">
+<figure><img loading="lazy" src="assets/project-storage-engine.jpg" alt="Terminal running the custom B+ tree storage engine REPL with insert, select, scan and exit commands"></figure>
+<div>
+<h3>Custom database storage engine</h3>
+<p class="hook">A database built from scratch: pages, B+ trees and a buffer pool. Insert, look up and scan for yourself.</p>
+<button class="more-btn" type="button" aria-expanded="false" aria-controls="m1">Show details</button>
+<div class="more" id="m1" hidden><ul class="tags"><li>Go</li><li>Systems Engineering</li><li>Data Structures</li><li>Concurrency</li></ul><ul class="hl"><li>Page-based engine on 4KB fixed binary pages with custom Little Endian serialization.</li><li>B+ tree index: O(log N) point lookups, cascading internal node splits, root promotions, and O(K) range scans over linked leaves.</li><li>Thread-safe in-memory LRU buffer pool with write-back dirty-page tracking to cut disk I/O.</li></ul></div>
+<div class="links"><a href="https://github.com/govind-geethub/custom-database-engine">GitHub</a></div>
+</div>
+</article>
+
+<article class="proj" data-cat="go api">
+<figure><img loading="lazy" src="assets/project-rss-aggregator.jpg" alt="RSS Aggregator dashboard with steps to register a user, add a feed, follow channels and fetch articles"></figure>
+<div>
+<h3>RSS feed aggregator</h3>
+<p class="hook">Want your tech news all at once? Subscribe to every feed and see it work yourself.</p>
+<button class="more-btn" type="button" aria-expanded="false" aria-controls="m2">Show details</button>
+<div class="more" id="m2" hidden><ul class="tags"><li>Go</li><li>PostgreSQL</li><li>SQLC</li><li>Goose</li><li>REST API</li></ul><ul class="hl"><li>Concurrent scraper using goroutines and thread-safe channels across 50+ feed subscriptions.</li><li>REST API with API-key authentication and PostgreSQL persistence, with type-safe queries from SQLC.</li><li>Deterministic schema migrations managed with Goose.</li></ul></div>
+<div class="links"><a href="https://govind-geethub.github.io/go-rss-aggregator/">Live demo</a><a href="https://github.com/govind-geethub/go-rss-aggregator">GitHub</a></div>
+</div>
+</article>
+
+<article class="proj" data-cat="go api">
+<figure><img loading="lazy" src="assets/project-url-shortener.jpg" alt="URL Shortener form with a long link field, an optional custom short name and a Shorten Link button"></figure>
+<div>
+<h3>Low-latency URL shortener</h3>
+<p class="hook">Long links in, short links out, and redirects in under a millisecond.</p>
+<button class="more-btn" type="button" aria-expanded="false" aria-controls="m3">Show details</button>
+<div class="more" id="m3" hidden><ul class="tags"><li>Go</li><li>Go-Fiber</li><li>Redis</li><li>Docker</li><li>REST API</li></ul><ul class="hl"><li>Sub-millisecond (&lt;1 ms) redirects: Redis caches lookups so the primary database is rarely hit.</li><li>Dockerized for reproducible deployments; Redis TTL expiration and dynamic cache keys control memory.</li><li>Custom Go-Fiber rate-limiting middleware throttles abusive clients and protects endpoints.</li></ul></div>
+<div class="links"><a href="https://govind-geethub.github.io/shorten-url-fiber-redis/">Live demo</a><a href="https://github.com/govind-geethub/shorten-url-fiber-redis">GitHub</a></div>
+</div>
+</article>
+
+<article class="proj" data-cat="api">
+<figure><img loading="lazy" src="assets/project-social-app.jpg" alt="Simple Social sign-in screen with email, username and password fields"></figure>
+<div>
+<h3>Social media backend &amp; app</h3>
+<p class="hook">Sign up, post a photo, scroll your feed. A full social app, from API to screen.</p>
+<button class="more-btn" type="button" aria-expanded="false" aria-controls="m4">Show details</button>
+<div class="more" id="m4" hidden><ul class="tags"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>Alembic</li><li>JWT</li><li>ImageKit</li><li>Streamlit</li></ul><ul class="hl"><li>Async FastAPI REST API with a Streamlit client: JWT authentication (FastAPI Users), image/video posts with captions, and a feed with author and timestamp metadata.</li><li>Ownership checks so users can delete only their own posts; media on ImageKit.</li><li>Async SQLAlchemy and Alembic migrations on PostgreSQL, deployed with environment-based configuration.</li></ul></div>
+<div class="links"><a href="https://simple-social-media.streamlit.app">Live demo</a><a href="https://github.com/govind-geethub/simple-social-media">GitHub</a></div>
+</div>
+</article>
+
+<article class="proj" data-cat="api">
+<figure><img loading="lazy" src="assets/project-asteroid-tracker.jpg" alt="Cosmic Asteroid Tracker showing a form to log an asteroid and a grid of tracked asteroids marked hazardous or safe orbit"></figure>
+<div>
+<h3>Cosmic Asteroid Tracker</h3>
+<p class="hook">Keep an eye on the rocks flying past us. Log them and flag the hazardous ones.</p>
+<button class="more-btn" type="button" aria-expanded="false" aria-controls="m5">Show details</button>
+<div class="more" id="m5" hidden><ul class="tags"><li>PostgreSQL</li><li>CRUD</li></ul><ul class="hl"><li>Dashboard backed by a local PostgreSQL database.</li><li>Log an object with ID, name, absolute magnitude (H) and hazard status; browse the inventory flagged hazardous or safe; drop entries you no longer track.</li></ul></div>
+</div>
+</article>
+</div></section>
+
+<section id="achievements"><div class="wrap">
+<h2>Problem solving &amp; achievements</h2>
+<dl class="cp">
+<div><dt>Flipkart GRiD 8.0</dt><dd>Semi-finalist, national-level engineering &amp; software challenge</dd></div>
+<div><dt>LeetCode</dt><dd>Peak rating 1737 (top 12% globally), 500+ problems solved <a class="pl" href="https://leetcode.com/u/Samael_1407/">View profile</a></dd></div>
+<div><dt>CodeChef</dt><dd>Peak rating 1501 (2-star), world rank 435 (Starters 237), world rank 840 (Starters 221) <a class="pl" href="https://www.codechef.com/users/samael_1407">View profile</a></dd></div>
+<div><dt>Codeforces</dt><dd>Peak rating 1220 (Pupil), 200+ problems solved <a class="pl" href="https://codeforces.com/profile/Samael_1407">View profile</a></dd></div>
+</dl>
+</div></section>
+
+<section id="education"><div class="wrap">
+<h2>Education &amp; leadership</h2>
+<div class="about">
+<div class="role-card">
+<h3>NIT Durgapur</h3>
+<div class="when">B.Tech, Mathematics and Computing | Expected graduation May 2028</div>
+<p>CGPA 8.45/10.0 (till 4th semester). Coursework: DSA, OOP, Operating Systems, Computer Networks, RDBMS, Probability and Statistics.</p>
+</div>
+<div class="role-card">
+<h3>Senior Coordinator, IEEE Student Branch NIT Durgapur</h3>
+<div class="when">June 2026 to present</div>
+<p>Organized technical seminars and inter-college hackathons, handling end-to-end logistics for 1,000+ cumulative participants.</p>
+</div>
+</div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<h2>Contact</h2>
+<a class="big" id="mail" href="mailto:govind16kr@gmail.com">govind16kr@gmail.com</a>
+<div class="links"><button class="btn" type="button" id="copy">Copy email</button><a href="tel:+918002282123">+91-8002282123</a><a href="https://github.com/govind-geethub">GitHub</a><a href="https://linkedin.com/in/govind-kr1905">LinkedIn</a></div>
+</div></section>
+
+<footer><div class="wrap">© 2026 Govind Kumar</div></footer>
+<script src="js/main.js" defer></script>
+</body>
+</html>
