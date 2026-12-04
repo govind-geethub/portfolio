@@ -15,3 +15,13 @@ cb.onclick=function(){
 })();
 
 document.querySelectorAll('.more-btn').forEach(function(b){b.onclick=function(){var p=document.getElementById(b.getAttribute('aria-controls')),o=b.getAttribute('aria-expanded')==='true';p.hidden=o;b.setAttribute('aria-expanded',String(!o));b.textContent=o?'Show details':'Hide details'}});
+
+// Click anywhere on a project card (image or text) to show or hide its details.
+// Links and the button keep their own behavior.
+document.querySelectorAll('.proj').forEach(function(card){
+  card.addEventListener('click',function(e){
+    if(e.target.closest('a')||e.target.closest('.more-btn'))return;
+    if(window.getSelection&&String(window.getSelection()).length)return;
+    card.querySelector('.more-btn').click();
+  });
+});
